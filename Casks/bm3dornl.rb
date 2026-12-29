@@ -1,6 +1,6 @@
 cask "bm3dornl" do
-  version "0.16.0"
-  sha256 "88513592f6ec2a2ba2c070f1fd8731b9bdeb51581f558f04a450c314d364926b"
+  version "0.17.0"
+  sha256 "3845b5837f91fb653ef98c434000d56423402628bc02b70de121d0c3ea5fef70"
 
   url "https://github.com/ornlneutronimaging/bm3dornl/releases/download/v#{version}/bm3dornl-#{version}-macos-arm64.dmg"
   name "BM3DORNL"
